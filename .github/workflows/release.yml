@@ -34,7 +34,7 @@ jobs:
       - uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1
         with:
           ruby-version: '4.0'
-          bundler: '4.0.22'
+          bundler: '4.1.1'
           bundler-cache: true
       - name: Validate version and package
         run: |
